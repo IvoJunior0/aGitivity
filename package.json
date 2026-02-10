@@ -1,0 +1,14 @@
+{
+  "name": "aGitivity",
+  "version": "1.0.0",
+  "description": "Um buscador CLI de atividades de usuários no GitHub.",
+  "keywords": [
+  ],
+  "license": "ISC",
+  "author": "ivoJr",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
